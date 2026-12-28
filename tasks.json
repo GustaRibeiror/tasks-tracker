@@ -1,1 +1,16 @@
-{"id":1,"description":"study php2","status":"toDo"}{"id":1,"description":"study php2","status":"toDo"}{"id":1,"description":"study php2","status":"toDo"}
+[
+    {
+        "id": 2,
+        "description": "Estudar Laravel e Vue",
+        "status": "todo",
+        "createdAt": "2026-12-28 13:43:07",
+        "updatedAt": "2026-12-28 13:43:15"
+    },
+    {
+        "id": 3,
+        "description": "Estudar SQL",
+        "status": "todo",
+        "createdAt": "2026-12-28 13:43:11",
+        "updatedAt": "2026-12-28 13:43:11"
+    }
+]

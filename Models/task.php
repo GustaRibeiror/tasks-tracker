@@ -1,37 +1,45 @@
 <?php
 
-class Task implements JsonSerializable {
-    private static int $nextId = 1;
+class Task
+{
     private int $id;
-    public string $description;
-    public string $status;
+    private string $description;
+    private string $status;
+    private string $createdAt;
+    private string $updatedAt;
 
-    public function __construct(
-        string $description
-    )
+    public function __construct(int $id, string $description)
     {
-        $this->id = self::$nextId++;
+        $this->id = $id;
         $this->description = $description;
-        $this->status = "toDo";
+        $this->status = "todo";
+
+        $this->createdAt = date('Y-m-d H:i:s');
+        $this->updatedAt = $this->createdAt;
     }
-    
-    public function getId(): int {
+
+    public function getId(): int
+    {
         return $this->id;
     }
 
-    public function getDescription(): string {
+    public function getDescription(): string
+    {
         return $this->description;
     }
 
-    public function getStatus(): string {
+    public function getStatus(): string
+    {
         return $this->status;
     }
 
-    public function jsonSerialize(): mixed {
-        return [
-            'id' => $this->id,
-            'description' => $this->description,
-            'status' => $this->status
-        ];
+    public function getCreatedAt(): string
+    {
+        return $this->createdAt;
+    }
+
+    public function getUpdatedAt(): string
+    {
+        return $this->updatedAt;
     }
 }
